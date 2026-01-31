@@ -14,11 +14,11 @@ const UserInfoCard = ({userId}:{userId:string}) => {
     {/* BOTTOM */}
     <div className="flex flex-col gap-4 text-gray-500">
     <div className="flex items-center gap-2">
-        <span className='text-xl text-black '>John Cena</span>
-        <span className='text-sm'>@johncena</span>
+        <span className='text-xl text-black '>Denzel Hlasela</span>
+        <span className='text-sm'>@denzehlasela</span>
     </div>
         <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sunt quaerat dolorum ipsum odit aut.
+           Computer Engineering Student at Midlands State University
         </p>
         <div className="flex items-center gap-2">
             <Image 
@@ -51,8 +51,8 @@ const UserInfoCard = ({userId}:{userId:string}) => {
                 alt=""
                 width={16}
                 height={16}/>
-                <Link href="" className='text-blue-500 font-medium'>
-                lama.dev
+                <Link href="https://github.com/mrhlasela" className='text-blue-500 font-medium'>
+                    github
                 </Link>
             </div>
             <div className="flex items-center gap-1">

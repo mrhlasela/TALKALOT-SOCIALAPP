@@ -10,7 +10,7 @@ const ProfileCard = () => {
         <Image src="https://c4.wallpaperflare.com/wallpaper/872/505/291/bmw-bmw-m4-car-cyan-wallpaper-preview.jpg" alt="" width={120} height={120} className="rounded-full w-12 h-12 absolute left-0 right-0 m-auto -bottom-6 ring-1 ring-white z-10 object-cover" />
       </div>
       <div className="h-20 flex flex-col gap-2 items-center">
-        <span className='font-semibold'>Josh Luther</span>
+        <span className='font-semibold'>Denzel Hlasela</span>
         <div className="flex items-center gap-4">
           <div className="flex">
             <Image 
