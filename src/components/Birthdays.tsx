@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
+import mikeImage from '../../public/mikeImage.jpg'
 
 const Birthdays = () => {
   return (
@@ -14,7 +15,7 @@ const Birthdays = () => {
       {/* USER */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <Image src="https://c4.wallpaperflare.com/wallpaper/531/951/621/digital-digital-art-artwork-illustration-minimalism-hd-wallpaper-preview.jpg" alt="" width={40} height={40} className='w-10 h-10 rounded-full object-cover'/>
+          <Image src={mikeImage} alt="" width={40} height={40} className='w-10 h-10 rounded-full object-cover'/>
           <span className="font-semibold truncate">Michael Jordan</span>
         </div>
     

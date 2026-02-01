@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
+import profilePic from '../../public/profilePic.jpg'
 
 const ProfileCard = () => {
   return (
@@ -7,7 +8,7 @@ const ProfileCard = () => {
       <div className="h-20 relative">
         <Image src="https://png.pngtree.com/background/20230616/original/pngtree-faceted-abstract-background-in-3d-with-shimmering-iridescent-metallic-texture-of-picture-image_3653595.jpg"
          alt="" fill className="rounded-md" />
-        <Image src="https://c4.wallpaperflare.com/wallpaper/872/505/291/bmw-bmw-m4-car-cyan-wallpaper-preview.jpg" alt="" width={120} height={120} className="rounded-full w-12 h-12 absolute left-0 right-0 m-auto -bottom-6 ring-1 ring-white z-10 object-cover" />
+        <Image src={profilePic} alt="" width={120} height={120} className="rounded-full w-12 h-12 absolute left-0 right-0 m-auto -bottom-6 ring-1 ring-white z-10 object-cover" />
       </div>
       <div className="h-20 flex flex-col gap-2 items-center">
         <span className='font-semibold'>Denzel Hlasela</span>

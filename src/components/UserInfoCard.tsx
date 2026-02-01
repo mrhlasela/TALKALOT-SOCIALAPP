@@ -14,8 +14,8 @@ const UserInfoCard = ({userId}:{userId:string}) => {
     {/* BOTTOM */}
     <div className="flex flex-col gap-4 text-gray-500">
     <div className="flex items-center gap-2">
-        <span className='text-xl text-black '>Denzel Hlasela</span>
-        <span className='text-sm'>@denzehlasela</span>
+        <span className='text-xl text-black '>Joshua Zirkzee</span>
+        <span className='text-sm'>@joshuaz</span>
     </div>
         <p>
            Computer Engineering Student at Midlands State University

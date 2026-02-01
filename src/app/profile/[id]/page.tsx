@@ -3,6 +3,7 @@ import LeftMenu from '@/components/LeftMenu'
 import RightMenu from '@/components/RightMenu'
 import Image from 'next/image'
 import React from 'react'
+import profilePic from '../../../../public/profilePic.jpg'
 
 const ProfilePage = () => {
   return (
@@ -20,10 +21,10 @@ const ProfilePage = () => {
                 fill
                 className="object-cover rounded-md"/>
                 <Image 
-                src="https://c4.wallpaperflare.com/wallpaper/872/505/291/bmw-bmw-m4-car-cyan-wallpaper-preview.jpg"
+                src={profilePic}
                 alt=""
-                width={1080} height={720}
-                className="w-32 h-32 rounded-full absolute left-0 right-0 m-auto -bottom-16 ring-4 ring-white"/>
+                width={640} height={320}
+                className="w-32 h-32 rounded-full absolute left-0 right-0 m-auto -bottom-16 ring-4 ring-white object-cover"/>
               </div>
               <h1 className='mt-20 mb-4 text-2xl font-medium'>Josh Luther</h1>
               <div className="flex items-center justify-center gap-12 mb-4">

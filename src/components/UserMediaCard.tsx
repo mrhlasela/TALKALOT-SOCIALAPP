@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
+import image from '../../public/wallpaper11.jpg'
 
 const UserMediaCard = ({userId}:{userId:string}) => {
   return (
@@ -14,56 +15,56 @@ const UserMediaCard = ({userId}:{userId:string}) => {
     <div className="flex gap-4 justify-between flex-wrap">
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>
       </div>
       <div className="relative w-1/5 h-24">
         <Image 
-        src="https://thumbs.dreamstime.com/b/happy-family-mother-father-children-son-daughter-sunset-nature-150794881.jpg"
+        src={image}
         alt=""
         fill
         className='object-cover rounded-md'/>

@@ -1,6 +1,8 @@
 import Image from 'next/image'
 import React from 'react'
 import Comments from './Comments'
+import feedImage from '../../public/wallpaper7.jpg'
+import profileImage from '../../public/wallpaper9.jpg'
 
 const Post = () => {
   return (
@@ -8,7 +10,7 @@ const Post = () => {
       {/* USER */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4">
-            <Image src="https://c4.wallpaperflare.com/wallpaper/846/662/475/nature-forest-trees-fall-wallpaper-preview.jpg" alt="" className="w-10 h-10 rounded-full" width={140} height={140}/>
+            <Image src={profileImage} alt="" className="w-10 h-10 rounded-full" width={140} height={140}/>
             <span className="font-medium">Jack Bright</span>
         </div>
             <Image src="/more.png" alt="" className="" width={16} height={16}/>
@@ -16,7 +18,7 @@ const Post = () => {
       {/* DESC */}
       <div className="flex flex-col gap-4 ">
         <div className="w-full min-h-96 relative">
-            <Image src="https://c1.wallpaperflare.com/preview/960/628/905/grass-cloud-sky-dark.jpg" 
+            <Image src={feedImage} 
             alt="" 
             fill
             className='object-cover rounded-md'/>

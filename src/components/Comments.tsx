@@ -1,4 +1,6 @@
 import Image from 'next/image'
+import profileImage1 from '../../public/wallpaper13.png'
+import profileImage2 from '../../public/wallpaper14.jpg'
 
 
 const Comments = () => {
@@ -6,7 +8,7 @@ const Comments = () => {
       <div className="">
         {/* WRITE */}
         <div className="flex items-center gap-4">
-            <Image src="https://c4.wallpaperflare.com/wallpaper/922/163/628/digital-art-car-neon-porsche-wallpaper-preview.jpg" alt="" className="w-8 h-8 rounded-full " width={32} height={32}/>
+            <Image src={profileImage1} alt="" className="w-8 h-8 rounded-full " width={32} height={32}/>
         <div className="flex-1 flex items-center justify-between bg-slate-100 rounded-xl text-sm px-6 py-2 w-full">
             <input type="text" placeholder="write a comment..." className='bg-transparent outline-none flex-1'/>
             <Image src="/emoji.png" className="cursor-pointer"width={32} height={32} alt=""/>
@@ -17,7 +19,7 @@ const Comments = () => {
             {/* COMMENT */}
             <div className="flex gap-4 justify-between mt-6 ">
                 {/* AVATAR */}
-                <Image src="https://c4.wallpaperflare.com/wallpaper/846/662/475/nature-forest-trees-fall-wallpaper-preview.jpg"
+                <Image src={profileImage2}
                 alt=""
                 width={40}
                 height={40}

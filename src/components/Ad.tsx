@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
+import ad from '../../public/ad.jpg'
 
 const Ad = ({size}: {size: "sm" | "md"| "lg"}) => {
   return (
@@ -16,14 +17,14 @@ const Ad = ({size}: {size: "sm" | "md"| "lg"}) => {
     {/* BOTTOM */}
     <div className={`flex flex-col mt-4 ${size ==="sm" ? "gap-2" : "gap-4"}`}>
       <div className={`relative w-full ${size==="sm" ? "h-24" : size==="md" ? "h-36" :"h-48"}`}>
-        <Image src="https://c0.wallpaperflare.com/preview/28/600/957/pair-of-black-white-and-red-air-jordan-1-shoes.jpg"
-        alt=""
+        <Image src={ad}
+        alt="ad"
         fill
         className='rounded-lg object-cover'
         />
       </div>
       <div className="flex items-center gap-4">
-      <Image src="https://c0.wallpaperflare.com/preview/28/600/957/pair-of-black-white-and-red-air-jordan-1-shoes.jpg"
+      <Image src={ad}
         alt=""
         width={24}
         height={24} 

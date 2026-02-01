@@ -1,6 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
+import profileImage from '../../public/wallpaper12.jpg'
 
 const FriendRequests = () => {
   return (
@@ -14,7 +15,7 @@ const FriendRequests = () => {
   {/* USER */}
   <div className="flex items-center justify-between gap-4">
     <div className="flex items-center gap-4 min-w-0 flex-1">
-      <Image src="https://c4.wallpaperflare.com/wallpaper/531/951/621/digital-digital-art-artwork-illustration-minimalism-hd-wallpaper-preview.jpg" alt="" width={40} height={40} className='w-10 h-10 rounded-full object-cover'/>
+      <Image src={profileImage} alt="" width={40} height={40} className='w-10 h-10 rounded-full object-cover'/>
       <span className="font-semibold truncate">Christopher Jacobs</span>
     </div>
 
