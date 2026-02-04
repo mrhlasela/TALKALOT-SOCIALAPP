@@ -1,7 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import profileImage from '../../public/wallpaper12.jpg'
+import profileImage from '../../public/wallpaper02.jpg'
 
 const FriendRequests = () => {
   return (

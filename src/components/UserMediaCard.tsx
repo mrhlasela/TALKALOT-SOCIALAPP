@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
-import image from '../../public/wallpaper11.jpg'
+import image from '../../public/wallpaper01.jpg'
 
 const UserMediaCard = ({userId}:{userId:string}) => {
   return (
